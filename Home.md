@@ -1,6 +1,6 @@
 
 ***
-# Save A Man  
+# Save And Run
 
 ***
 > * Lee Byoungho(dlqudgh0731@naver.com)
@@ -25,14 +25,14 @@ Learn English words to play hangman game
 
 ***
 
-key feature(adv)
+**Key Feature**
 
 * Suddenly occur Event that give a random point
 * Can choose English level when make a game room 
 * limit chance to answer the question
 
 ***
-required techonolgy for implement
+**Read **
 
 1. Use a socket progaming 
     *  comunication each other cliet
@@ -40,7 +40,7 @@ required techonolgy for implement
 2. Use a multithread
 
 ***
- Role of each member
+ **Role of each member**
 * Draw picture : Kim Yoonjin
 * Main idea : Kim Yoonjin
 * Sub idea : Lee Byoungho, Han Jeongho
