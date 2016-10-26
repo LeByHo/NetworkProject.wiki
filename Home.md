@@ -1,6 +1,6 @@
 
 ***
-# Save And Run
+# Save And Learn
 
 ***
 > * Lee Byoungho(dlqudgh0731@naver.com)
@@ -8,7 +8,7 @@
 > * Kim Yoonjin(95yjkim95@gamil.com)
 
 ***
-> **Goal** 
+**Goal** 
 Learn English words to play hangman game   
 
 
@@ -32,7 +32,7 @@ Learn English words to play hangman game
 * limit chance to answer the question
 
 ***
-**Read **
+**Required technology**
 
 1. Use a socket progaming 
     *  comunication each other cliet
