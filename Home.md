@@ -6,6 +6,6 @@
 
 ***
 
-> Lee byoung ho(dlqudgh0731@naver.com)
-> H
+> Lee byoungho(dlqudgh0731@naver.com)
+> Han Jeongho(hanwjdgh@naver.com)
 > K
