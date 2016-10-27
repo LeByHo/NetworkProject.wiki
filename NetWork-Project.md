@@ -4,6 +4,7 @@
 
 *** 
 
+
 ## **Member**
 > * Han Jeongho(hanwjdgh@naver.com)
 > * Lee Byoungho(dlqudgh0731@naver.com)
@@ -11,13 +12,13 @@
 
 ***
 ## **Goal** 
-* Easy to learn English words to play hangman game   
+* _Easy to learn English words to play hangman game_   
 
 
 ***
 ## **Brief description of project**  
 
-*  Our team make a education and exciting game base of hangman
+*  _Our team make a education and exciting game base of hangman_
 
 ***
 ## **Contents**
@@ -41,28 +42,28 @@
 ## **Required technology**
  
 >1. Use a socket progaming 
-    *  comunication each other client
+    *  Communication each other client
   
 >2. Use a multithread
 
 ***
 ## **Timeline**
 > 
-* 10/25~10/27 : Meeting to come up with ideas and make a wiki page
+* 10/25~27 : Meeting to come up with ideas and make a wiki page
 * 10/28 : 3 min presentation
 * 10/31~11/3 : Proposal meeting with TA
 * 11/4 : Resubmit Project Proposal
-* 11/5~11/8 : Make a base and Construct Data base
-* 11/9~11/13 : Realize start game
-* 11/14~11/20 : Realize main game
-* 11/21~11/30 : Insert BGM and Modify design
-* 12/1~12/8 : Debugging and Make a Final presentation
+* 11/5~8 : Make a base and Construct Data base
+* 11/9~13 : Realize start game
+* 11/14~20 : Realize main game
+* 11/21~30 : Insert BGM and Modify design
+* 12/1~8 : Debugging and Make a Final presentation
 
 
 ***
 ## **Roles of each member**
 > 
-* Draw picture : Kim Yoonjin
+* Design : Kim Yoonjin
 * Main idea : Kim Yoonjin
 * Construct database : Lee Byoungho
 * Construct start game : Han Jeongho
