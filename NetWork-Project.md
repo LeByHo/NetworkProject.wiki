@@ -37,7 +37,7 @@
 * Suddenly occur Event that give a random point
 * Can choose English level when make a game room 
 * limit chance to answer the question
-* Provide a example sentence and word mean when correct answer
+* Provide a example sentence and word mean when guess correctly answer
 
 ***
 ## **Required technology**
