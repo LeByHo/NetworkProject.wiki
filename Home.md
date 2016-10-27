@@ -13,7 +13,9 @@
 
 
 ***
-**Brief description of project**  :  Our team make a education and exting game base of hangman
+**Brief description of project**  
+
+ Our team make a education and exting game base of hangman
 ***
 **Contents**
 
