@@ -9,13 +9,14 @@
 
 ***
 ## **Goal** 
- Learn English words to play hangman game   
+* Learn English words to play hangman game   
 
 
 ***
 **Brief description of project**  
 
- Our team make a education and exciting game base of hangman
+*  Our team make a education and exciting game base of hangman
+
 ***
 **Contents**
 
@@ -38,7 +39,7 @@
 **Required technology**
  
 >1. Use a socket progaming 
-    *  comunication each other cliet
+    *  comunication each other client
   
 >2. Use a multithread
 
@@ -69,7 +70,5 @@
 * First presentation : Kim Yoonjin
 * Last presentation : Lee Byoungho
 * Make wikipage : Lee Byoung ho
-
-***
 
 ***
