@@ -58,7 +58,7 @@
 
 
 ***
- **Role of each member**
+ **Roles of each member**
 > 
 * Draw picture : Kim Yoonjin
 * Main idea : Kim Yoonjin
