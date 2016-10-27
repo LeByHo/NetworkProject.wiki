@@ -3,8 +3,8 @@
 # Save And Learn
 
 *** 
-> * Lee Byoungho(dlqudgh0731@naver.com)
 > * Han Jeongho(hanwjdgh@naver.com)
+> * Lee Byoungho(dlqudgh0731@naver.com)
 > * Kim Yoonjin(95yjkim95@gamil.com)
 
 ***
@@ -69,6 +69,6 @@
 * Construct main game : Lee Byoungho, Han Jeongho, Kim Yoonjin 
 * First presentation : Kim Yoonjin
 * Last presentation : Lee Byoungho
-* Make wikipage : Lee Byoung ho
+* Make wikipage : Lee Byoungho
 
 ***
