@@ -46,7 +46,7 @@
 ***
 **Timeline**
 > 
-* 10/25~10/27 : Meting to idea and make wiki page
+* 10/25~10/27 : Meeting to come up with ideas and make a wiki page
 * 10/28 : 3 min presentation
 * 10/31~11/3 : Proposal meeting with TA
 * 11/4 : Resubmit Project Proposal
