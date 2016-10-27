@@ -8,8 +8,8 @@
 > * Kim Yoonjin(95yjkim95@gamil.com)
 
 ***
-**Goal** 
-Learn English words to play hangman game   
+## **Goal** 
+ Learn English words to play hangman game   
 
 
 ***
@@ -40,10 +40,22 @@ Learn English words to play hangman game
 2. Use a multithread
 
 ***
+**Timeline**
+* 10/25~10/27 : Meting to idea and make wiki page
+* 10/28 : 3 min presentation
+* 10/31~11/3 : Proposal meeting with TA
+* 11/4 : Resubmit Project Proposal
+* 11/5~11/8 : Make a base and Construct Data base
+* 11/9~11/13 : Realize start game
+* 11/14~11/20 : Realize main game
+* 11/21~11/30 : Insert BGM and Modify design
+* 12/1~12/8 : Debugging and Make a Final presentation
+
+
+***
  **Role of each member**
 * Draw picture : Kim Yoonjin
 * Main idea : Kim Yoonjin
-* Sub idea : Lee Byoungho, Han Jeongho
 * Construct database : Lee Byoungho
 * Construct start game : Han Jeongho
 * Construct chatting and whisper : Kim Yoonjin
@@ -51,3 +63,4 @@ Learn English words to play hangman game
 * Construct main game : Lee Byoungho, Han Jeongho, Kim Yoonjin 
 * First presentation : Kim Yoonjin
 * Last presentation : Lee Byoungho
+* Make wikipage : Lee Byoung ho
