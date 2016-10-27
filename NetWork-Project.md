@@ -9,7 +9,7 @@
 
 ***
 ## **Goal** 
-* Learn English words to play hangman game   
+* Easy to learn English words to play hangman game   
 
 
 ***
