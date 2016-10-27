@@ -27,7 +27,7 @@
 2. Login and select image each user to use in server
 3. Provide to make a game room
 4. Provide Strat game
-5. main game : hangman
+5. Main game : hangman
 
 ***
 
