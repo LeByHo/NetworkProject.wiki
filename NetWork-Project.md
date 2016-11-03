@@ -1,6 +1,6 @@
 
 ***
-# Save And Learn
+# VocaPop
 
 *** 
 
@@ -12,22 +12,22 @@
 
 ***
 ## **Goal** 
-* _Easy to learn English words to play hangman game_   
+* _Memorize Englishe words by selecting in the various field and level easily_   
 
 
 ***
 ## **Brief description of project**  
 
-*  _Our team make a education and exciting game base of hangman_
+*  _Our team make a program to study TOEIC voca_
 
 ***
 ## **Contents**
 
-> 1. Ranking service to user
+> 1. User hava a own VOCA book.
 2. Login and select image each user to use in server
-3. Provide to make a game room
-4. Provide Strat game
-5. Main game : hangman
+3. Provide to make a study room
+4. Provide variety field and level
+5. Provide program to study 
 
 ***
 
