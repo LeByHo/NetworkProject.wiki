@@ -28,22 +28,22 @@
 3. Provide to make a study room
 4. Provide variety field and level
 5. Provide program to study easily 
-6. F
+6. Provide Final Test when finish the each field
 
 ***
 
 ## **Key Feature**
-* Own VOCA book.
-* Can choose English level when make a game room 
-* limit chance to answer the question
-* Provide a example sentence and word mean when guess correctly answer
+* VOCA book and memory book
+* Can choose variety field and level by make a room
+* Final Test when finish the each field 
+* Login service
+* Delete words in VOCA book when user memorize
 
 ***
 ## **Required technology**
  
 >1. Use a socket progaming 
     *  Communication each other client
-  
 >2. Use a multithread
 
 ***
@@ -54,8 +54,8 @@
 * 10/31~11/3 : Proposal meeting with TA
 * 11/4 : Resubmit Project Proposal
 * 11/5~8 : Make a base and Construct Data base
-* 11/9~13 : Realize start game
-* 11/14~20 : Realize main game
+* 11/9~13 : Realize room system
+* 11/14~20 : Realize program and variety function
 * 11/21~30 : Insert BGM and Modify design
 * 12/1~8 : Debugging and Make a Final presentation
 
@@ -66,10 +66,10 @@
 * Design : Kim Yoonjin
 * Main idea : Kim Yoonjin
 * Construct database : Lee Byoungho
-* Construct start game : Han Jeongho
-* Construct chatting and whisper : Kim Yoonjin
+* Construct VOCA book : Han Jeongho
+* Construct Final test : Kim Yoonjin
 * Insert BGM : Han Jeongho
-* Construct main game : Lee Byoungho, Han Jeongho, Kim Yoonjin 
+* Construct main program : Lee Byoungho, Han Jeongho, Kim Yoonjin 
 * First presentation : Kim Yoonjin
 * Last presentation : Lee Byoungho
 * Make wikipage : Lee Byoungho
