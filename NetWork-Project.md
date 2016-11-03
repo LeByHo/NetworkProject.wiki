@@ -27,14 +27,13 @@
 2. Login and select image each user to use in server
 3. Provide to make a study room
 4. Provide variety field and level
-5. Provide program to study 
+5. Provide program to study easily 
+6. F
 
 ***
 
 ## **Key Feature**
-
->
-* Suddenly occur Event that give a random point
+* Own VOCA book.
 * Can choose English level when make a game room 
 * limit chance to answer the question
 * Provide a example sentence and word mean when guess correctly answer
