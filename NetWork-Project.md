@@ -67,7 +67,7 @@
 * Design : Kim Yoonjin
 * Main idea : Kim Yoonjin
 * Construct database : Lee Byoungho
-* Construct Finaltest system : Han Jeongho
+* Construct Final test system : Han Jeongho
 * Construct Chatting room : Kim Yoonjin
 * Insert BGM : Han Jeongho
 * Construct main program : Lee Byoungho, Han Jeongho, Kim Yoonjin 
