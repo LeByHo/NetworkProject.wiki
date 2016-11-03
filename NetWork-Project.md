@@ -25,7 +25,7 @@
 
 > 1. User hava a own VOCA book.
 2. Login and select image each user to use in server
-3. Provide to make a study room
+3. Provide chatting room and server chatting
 4. Provide variety field and level
 5. Provide program to study easily 
 6. Provide Final Test when finish the each field
@@ -34,10 +34,11 @@
 
 ## **Key Feature**
 * VOCA book and memory book
-* Can choose variety field and level by make a room
+* Can choose variety field and level
 * Final Test when finish the each field 
 * Login service
 * Delete words in VOCA book when user memorize
+* Can server chatt and make a chatting room
 
 ***
 ## **Required technology**
@@ -54,7 +55,7 @@
 * 10/31~11/3 : Proposal meeting with TA
 * 11/4 : Resubmit Project Proposal
 * 11/5~8 : Make a base and Construct Data base
-* 11/9~13 : Realize room system
+* 11/9~13 : Realize chatting room system
 * 11/14~20 : Realize program and variety function
 * 11/21~30 : Insert BGM and Modify design
 * 12/1~8 : Debugging and Make a Final presentation
@@ -66,8 +67,8 @@
 * Design : Kim Yoonjin
 * Main idea : Kim Yoonjin
 * Construct database : Lee Byoungho
-* Construct VOCA book : Han Jeongho
-* Construct Final test : Kim Yoonjin
+* Construct Finaltest system : Han Jeongho
+* Construct Chatting room : Kim Yoonjin
 * Insert BGM : Han Jeongho
 * Construct main program : Lee Byoungho, Han Jeongho, Kim Yoonjin 
 * First presentation : Kim Yoonjin
