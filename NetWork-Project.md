@@ -37,7 +37,8 @@
 * Join, Login, Logout service
 * VOCA-books & user's own Memory-book
 * User can choose various fields and levels 
-   *Final Test after finishing each field 
+   
+    *Final Test after finishing each field 
 * Insert wrong or unremembered words into Memory-book
 * Delete words which user memorized from Memory-book
 * User can make a chatting room
