@@ -12,33 +12,35 @@
 
 ***
 ## **Goal** 
-* _Memorize Englishe words by selecting in the various field and level easily_   
+* _Memorize English words easily with various field levels_
 
 
 ***
 ## **Brief description of project**  
 
-*  _Our team make a program to study TOEIC voca_
+*  _Our team makes a program to study TOEIC vocabularies_
 
 ***
 ## **Contents**
 
-> 1. User hava a own VOCA book.
-2. Login and select image each user to use in server
-3. Provide chatting room and server chatting
-4. Provide variety field and level
-5. Provide program to study easily 
-6. Provide Final Test when finish the each field
+> 1. Each User has own VOCA book.
+2. Join, Log-in, Log-out service
+3. User can choose image to use in server
+4. Provide chatting rooms and server chatting space
+5. Provide various fields and levels
+6. Provide program to memorize TOEIC vocabularies easily 
+7. Provide Final Test when finish the each field
 
 ***
 
 ## **Key Feature**
-* VOCA book and memory book
-* Can choose variety field and level
-* Final Test when finish the each field 
-* Login service
-* Delete words in VOCA book when user memorize
-* Can server chatt and make a chatting room
+* Join, Login, Logout service
+* VOCA-books & user's own Memory-book
+* User can choose various fields and levels 
+   *Final Test after finishing each field 
+* Insert wrong or unremembered words into Memory-book
+* Delete words which user memorized from Memory-book
+* User can make a chatting room
 
 ***
 ## **Required technology**
@@ -56,7 +58,7 @@
 * 11/4 : Resubmit Project Proposal
 * 11/5~8 : Make a base and Construct Data base
 * 11/9~13 : Realize chatting room system
-* 11/14~20 : Realize program and variety function
+* 11/14~20 : Realize program and various function
 * 11/21~30 : Insert BGM and Modify design
 * 12/1~8 : Debugging and Make a Final presentation
 
