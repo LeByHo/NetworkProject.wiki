@@ -24,7 +24,7 @@
 ## **Contents**
 
 > 1. Each User has own VOCA book.
-2. Join, Log-in, Log-out service
+2. Join, Finds ID & Password
 3. User can choose image to use in server
 4. Provide chatting rooms and server chatting space
 5. Provide various fields and levels
