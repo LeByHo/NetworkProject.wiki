@@ -70,7 +70,9 @@
 * 12/1~8 : Debugging and Make a Final presentation
 
 ## **Timeline**
-![]("https://cloud.githubusercontent.com/assets/22839661/20921507/ca976426-bbe7-11e6-84b5-961cabee0885.PNG")
+
+![](https://cloud.githubusercontent.com/assets/22839661/20921507/ca976426-bbe7-11e6-84b5-961cabee0885.PNG)
+
 ***
 ## **Roles of each member**
 > 
