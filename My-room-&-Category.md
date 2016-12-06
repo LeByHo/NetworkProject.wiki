@@ -8,7 +8,7 @@
 ## **Sample Category**
 ![](https://cloud.githubusercontent.com/assets/22839661/20923936/31bbe802-bbf2-11e6-85af-089de7cef4e9.png)
 
-## **Technology**
+## **How To Make?**
 * Use Thread to move the VOCA POP
 * Use MouseListener to visible Category button
  
