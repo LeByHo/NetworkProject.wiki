@@ -45,15 +45,15 @@
 ***
 ## **Required technology**
  
->1. G.U.I  
+1. G.U.I  
     *  Java Swing
->2. Chat service
+2. Chat service
     * Socket Programming
->3. Animation
+3. Animation
     * Multi Threads
->4. Connect to Data Base
+4. Connect to Data Base
     * Use JDBC
->5. BGM
+5. BGM
     * Javax Sound
 
 ***
