@@ -12,7 +12,7 @@
 
 ***
 ## **Goal** 
-* _Memorize English words easily with various field levels_
+* _Memorize TOEIC vocabularies easily by selecting in the various field levels_
 
 
 ***
@@ -45,9 +45,16 @@
 ***
 ## **Required technology**
  
->1. Use a socket progaming 
-    *  Communication each other client
->2. Use a multithread
+>1. G.U.I  
+    *  Java Swing
+>2. Chat service
+    * Socket Programming
+>3. Animation
+    * Multi Threads
+>4. Connect to Data Base
+    * Use JDBC
+>5. BGM
+    * Javax Sound
 
 ***
 ## **Timeline**
