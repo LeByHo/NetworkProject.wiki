@@ -69,7 +69,8 @@
 * 11/21~30 : Insert BGM and Modify design
 * 12/1~8 : Debugging and Make a Final presentation
 
-## **Timeline**![](<img width="323" alt="default" src="https://cloud.githubusercontent.com/assets/22839661/20921507/ca976426-bbe7-11e6-84b5-961cabee0885.PNG">)
+## **Timeline**
+![](<img width="323" alt="default" src="https://cloud.githubusercontent.com/assets/22839661/20921507/ca976426-bbe7-11e6-84b5-961cabee0885.PNG">)
 
 
 ***
