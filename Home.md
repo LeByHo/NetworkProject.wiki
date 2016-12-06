@@ -3,4 +3,4 @@
 ***
 
 
-You can use learn TOEIC vocabulary easily.
+You can learn TOEIC vocabulary easily.
