@@ -10,4 +10,5 @@
 
 ## **Technology**
 * Use Thread to move the VOCA POP
-* Mouse Listener
+* Use MouseListener to visible Category button
+ 
