@@ -58,33 +58,10 @@
 
 ***
 ## **Timeline**
-> 
-* 10/25~27 : Meeting to come up with ideas and make a wiki page
-* 10/28 : 3 min presentation
-* 10/31~11/3 : Proposal meeting with TA
-* 11/4 : Resubmit Project Proposal
-* 11/5~8 : Make a base and Construct Data base
-* 11/9~13 : Realize chatting room system
-* 11/14~20 : Realize program and various function
-* 11/21~30 : Insert BGM and Modify design
-* 12/1~8 : Debugging and Make a Final presentation
-
-## **Timeline**
 
 ![](https://cloud.githubusercontent.com/assets/22839661/20921507/ca976426-bbe7-11e6-84b5-961cabee0885.PNG)
 
 ***
 ## **Roles of each member**
-> 
-* Design : Kim Yoonjin
-* Main idea : Kim Yoonjin
-* Construct database : Lee Byoungho
-* Construct Final test system : Han Jeongho
-* Construct Chatting room : Kim Yoonjin
-* Insert BGM : Han Jeongho
-* Construct main program : Lee Byoungho, Han Jeongho, Kim Yoonjin 
-* First presentation : Kim Yoonjin
-* Last presentation : Lee Byoungho
-* Make wikipage : Lee Byoungho
-
+![](https://cloud.githubusercontent.com/assets/22839661/20921620/5566eb80-bbe8-11e6-957c-7faf9edf700e.PNG)
 ***
