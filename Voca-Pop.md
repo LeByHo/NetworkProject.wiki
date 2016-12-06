@@ -62,5 +62,5 @@
 
 ***
 ## **Roles of each member**
-![](https://cloud.githubusercontent.com/assets/22839661/20923056/f80d525c-bbed-11e6-8d00-9eb15d382af1.PNG)
+![](https://cloud.githubusercontent.com/assets/22839661/20923095/33be0d82-bbee-11e6-8ece-6b81eb561b8f.PNG)
 ***
